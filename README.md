@@ -1,15 +1,3 @@
-Perfecto. Con lo que me has pasado ya puedo hacer un **README inicial para tu perfil de GitHub**. Está pensado para el repositorio especial:
-
-```
-robert-cordero/robert-cordero
-```
-
-Si lo creas, este README se mostrará **en tu página principal de GitHub**.
-
-Te dejo una versión **limpia, profesional y bastante estándar entre desarrolladores**:
-
----
-
 # 👋 Hi, I'm Robert Cordero
 
 🎓 Computer Engineering Student at **UPC (Universitat Politècnica de Catalunya)**
